@@ -25,7 +25,7 @@ With TestMu AI (Formerly LambdaTest), you can perform End-to-End (E2E) testing b
 Clone and install dependencies:
 
 ```bash
-git clone https://github.com/LambdaTest-sample-test-frameworks/Ruby-UnitTest-Selenium && cd Ruby-UnitTest-Selenium
+git clone https://github.com/LambdaTest/Ruby-UnitTest-Selenium && cd Ruby-UnitTest-Selenium
 bundle install
 ```
 
